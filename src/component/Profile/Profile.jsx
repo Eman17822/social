@@ -4,7 +4,7 @@ import { useQuery } from "@tanstack/react-query"
 import axios from "axios"
 import { ClipLoader } from "react-spinners";
 import PostCreation from '../PostCreate/PostCreate';
-import Home from '../Home/Home';
+// import Home from '../Home/Home';
 
 export default function Profile() {
 
@@ -43,7 +43,7 @@ export default function Profile() {
 
   const user = data?.data?.data
 
-  
+
 
   return (
     <>
@@ -61,7 +61,7 @@ export default function Profile() {
               <div className="flex items-center gap-4">
 
                 <img
-                  src={user.user?.photo}
+                  src={user.user?.photo || '/default-avatar.png'}
                   className="w-24 h-24 rounded-full border-4 border-white shadow-md"
                   alt="profile"
                 />
@@ -111,7 +111,7 @@ export default function Profile() {
                 <p className='my-2'>Gender :-{user.user?.gender}</p>
 
                 <p className="">
-                 Email :- {user.user?.email}
+                  Email :- {user.user?.email}
                 </p>
 
                 <p className='my-2'>  Birth Day :-{user.user.dateOfBirth}</p>

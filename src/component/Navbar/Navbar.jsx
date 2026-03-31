@@ -10,17 +10,17 @@ import {
   Avatar,
 } from "@heroui/react";
 import { Link, Navigate, useNavigate } from 'react-router-dom';
-import Register from './../Register/Register';
+// import Register from './../Register/Register';
 // import Login from './../Login/Login';
 import { CgProfile } from "react-icons/cg";
 // import Home from './../Home/Home';
 import { useContext } from "react";
 import { AuthContext } from '../Context/AuthContext';
-import Notifications from "../Notifications/Notifications";
-import Profile from "../profile/Profile";
+// import Notifications from "../Notifications/Notifications";
+// import Profile from "../profile/Profile";
 import { Badge, Button } from "@heroui/react";
-import ChangePasswordPage from "../ChangePassword/ChangePasswordPage";
-import Home from "../Home/Home";
+// import ChangePasswordPage from "../ChangePassword/ChangePasswordPage";
+// import Home from "../Home/Home";
 import { IoMdHome } from "react-icons/io";
 
 
